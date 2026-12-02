@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "talk-like-human",
+  "description": "Give your AI a human output channel: 10 bits per second.",
+  "owner": {
+    "name": "fengyiqicoder"
+  },
+  "plugins": [
+    {
+      "name": "talk-like-human",
+      "description": "Limits the AI's output channel to human bandwidth, 10 bits per second, so every word has to be chosen.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

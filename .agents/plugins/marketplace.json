@@ -1,0 +1,21 @@
+{
+  "name": "talk-like-human",
+  "interface": {
+    "displayName": "Talk Like Human"
+  },
+  "plugins": [
+    {
+      "name": "talk-like-human",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/fengyiqicoder/talk-like-human.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

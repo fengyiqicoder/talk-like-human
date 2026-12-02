@@ -1,0 +1,28 @@
+{
+  "name": "talk-like-human",
+  "version": "0.1.0",
+  "description": "Give Codex a human output channel: 10 bits per second. It thinks first, prices each reply in seconds, and sends only the words that earned a place.",
+  "author": {
+    "name": "fengyiqicoder",
+    "url": "https://github.com/fengyiqicoder"
+  },
+  "homepage": "https://github.com/fengyiqicoder/talk-like-human",
+  "repository": "https://github.com/fengyiqicoder/talk-like-human",
+  "license": "MIT",
+  "keywords": ["output-style", "human-like", "skills", "codex", "productivity"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Talk Like Human",
+    "shortDescription": "Output at human bandwidth: 10 bits per second",
+    "longDescription": "Limits the output channel to 10 bits per second, the rate people live with. The agent thinks the answer through, decides how many seconds the reply is worth, and sends only what fits.",
+    "developerName": "fengyiqicoder",
+    "category": "Productivity",
+    "capabilities": ["Instructions"],
+    "websiteURL": "https://github.com/fengyiqicoder/talk-like-human",
+    "defaultPrompt": [
+      "Turn on talk-like-human for this session.",
+      "Answer this at human bandwidth."
+    ],
+    "brandColor": "#111827"
+  }
+}
